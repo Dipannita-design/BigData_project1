@@ -28,7 +28,7 @@ Developed a scalable, end‑to‑end big data pipeline that processes GB‑scale
 
 👉 [Upload the processed file](data/processed/cleaned_sample.csv)
 
-🧠 **Tech Stack:** PySpark | Streamlit | Plotly | Pandas | Python  
+🧠 **Tech Stack:** PySpark | Streamlit | Plotly | Pandas | Python
 
 For a detailed explanation and demo video, please visit my GitHub repository.  
 To explore the entire codebase and workflow, check it out on my GitHub profile.
